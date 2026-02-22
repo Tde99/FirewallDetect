@@ -43,4 +43,15 @@ Make the script executable:
 **Usage**
 To ensure the script can install dependencies and run network scans, execute with sudo:
 
-sudo python3
+sudo python3 firewall_detector.py
+
+**Workflow:**
+1. **Target Input:** Provide the URL or IP address of the target website (e.g., example.com).
+2. **Analysis:** The tool sends a series of probes to the target and analyzes the HTTP responses.
+3. **Identification:** If a firewall is present, the script displays the exact vendor and type.
+4. **Retry/Exit:** Choose to scan another target or close the application.
+
+**Important Notes:**
+* **Root Privileges:** Required for the initial `apt-get install figlet` command.
+* **Ethics:** Only scan domains you have explicit permission to test.
+* **Accuracy:** For best results, ensure your network connection is stable as WAF detection relies on response patterns.
